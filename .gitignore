@@ -1,0 +1,53 @@
+docs/*
+
+# --- Go ---
+# Binaries
+/bin/
+/dist/
+# specific binary name for your project
+pr-slice
+pr-slice.exe
+
+# Test output and code coverage
+*.out
+*.test
+coverage.txt
+coverage.html
+
+# Go workspace file (used for local multi-module development)
+go.work
+go.work.sum
+
+# Vendor directory (optional: uncomment if you don't want to commit dependencies)
+# vendor/
+
+# --- Tools & Config ---
+# Local configuration file (keep your personal settings local)
+.pr-slice.toml
+
+# --- IDEs & Editors ---
+# VS Code
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+*.code-workspace
+
+# JetBrains (GoLand)
+.idea/
+*.iml
+
+# Vim/Emacs
+*.swp
+*~
+\#*#
+
+# --- OS Specific ---
+# Mac
+.DS_Store
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
